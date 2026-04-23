@@ -1,6 +1,7 @@
 # Local-only project archives and large demo files
 local-only/
 *.mp4
+Rohith B N Mtech Project final review .pptx
 
 # Local credentials and environment files
 .env
