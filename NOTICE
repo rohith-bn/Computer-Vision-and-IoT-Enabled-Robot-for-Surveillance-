@@ -1,0 +1,9 @@
+Code in this repository is released under the MIT License.
+
+Academic documents, presentation files, videos, and other non-code materials are
+included for portfolio and reference purposes only, unless explicitly stated
+otherwise.
+
+Third-party assets retain their original licenses. The Haar cascade classifier
+under `vision/haarcascade_frontalface_default.xml` is a third-party OpenCV model
+asset and is included to document the original project implementation.
