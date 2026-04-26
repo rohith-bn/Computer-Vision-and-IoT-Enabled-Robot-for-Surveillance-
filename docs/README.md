@@ -5,10 +5,9 @@ This folder contains academic and portfolio reference material for the M.Tech pr
 
 ## Contents
 
-- `report/project-report.pdf` - complete M.Tech project report.
-- `papers/published-paper.pdf` - published paper based on the project.
-- `papers/ieee-format-draft.pdf` - IEEE-format project paper draft.
-- `presentation/final-review-presentation.pptx` - final project review presentation.
+Public repository documentation is intentionally limited. Sensitive academic
+artifacts such as the project report, papers, and presentation are kept in a
+local-only archive and are not published in this GitHub repository.
 
 ## License Note
 

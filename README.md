@@ -116,10 +116,8 @@ repository.
 
 ## Academic References
 
-- [Complete project report](docs/report/project-report.pdf)
-- [Published paper](docs/papers/published-paper.pdf)
-- [IEEE-format paper draft](docs/papers/ieee-format-draft.pdf)
-- [Final review presentation](docs/presentation/final-review-presentation.pptx)
+Detailed academic documents and presentation materials are kept locally and are
+not published in the public repository.
 
 ## Project Context
 
